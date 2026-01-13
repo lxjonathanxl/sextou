@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">sextou</string>
+    <string name="party_title_hint">Enter a title for the party.</string>
+    <string name="party_title_label">Title</string>
+    <string name="party_details_label">Details</string>
+    <string name="party_attend_label">Will attend</string>
+</resources>

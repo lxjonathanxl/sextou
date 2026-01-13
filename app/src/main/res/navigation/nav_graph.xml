@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/partyListFragment">
+
+    <fragment
+        android:id="@+id/partyListFragment"
+        android:name="com.lxjonathanxl.android.sextou.PartyListFragment"
+        android:label="PartyListFragment"
+        tools:layout="@layout/fragment_party_list" >
+        <action
+            android:id="@+id/show_party_detail"
+            app:destination="@id/partyDetailFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/partyDetailFragment"
+        android:name="com.lxjonathanxl.android.sextou.PartyDetailFragment"
+        android:label="PartyDetailFragment"
+        tools:layout="@layout/fragment_party_detail" >
+        <argument
+            android:name="partyId"
+            app:argType="java.util.UUID" />
+    </fragment>
+    <dialog
+        android:id="@+id/datePickerFragment"
+        android:name="com.lxjonathanxl.android.sextou.DatePickerFragment"
+        android:label="DatePickerFragment" />
+</navigation>

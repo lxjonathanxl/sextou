@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Main Ticket Body with side cut-outs -->
+    <path
+        android:fillColor="#111"
+        android:pathData="M22,10V6a2,2 0,0 0,-2 -2H4A2,2 0,0 0,2 6v4a2,2 0,0 1,0 4v4a2,2 0,0 0,2 2h16a2,2 0,0 0,2 -2v-4a2,2 0,0 1,0 -4zM20,18H4V15.54a3.5,3.5 0,0 0,0 -7.08V6H20v2.46a3.5,3.5 0,0 0,0 7.08V18z" />
+
+    <!-- Perforation Line (Small circles/dots) -->
+    <path
+        android:fillColor="#111"
+        android:pathData="M9,7h1.5v1.5h-1.5zM9,11.25h1.5v1.5h-1.5zM9,15.5h1.5v1.5h-1.5z" />
+
+    <!-- Carnival Star/Emblem inside the ticket -->
+    <path
+        android:fillColor="#111"
+        android:pathData="M15.5,9.5l0.85,1.72l1.9,0.28l-1.37,1.34l0.32,1.89l-1.7,-0.89l-1.7,0.89l0.32,-1.89l-1.37,-1.34l1.9,-0.28z" />
+
+</vector>
